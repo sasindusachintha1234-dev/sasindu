@@ -109,13 +109,9 @@ I am currently studying a **Higher Diploma in Computing / Software Engineering**
 ## 📊 My GitHub Stats
 
 <p align="center">
-<a href="https://github.com/sasindusachintha/github-readme-stats">
-<img alt="Sasindu Github Stats" src="https://github-readme-stats-two-theta-36.vercel.app/api?username=sasindusachintha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D11[...]
-</a>
+<img alt="Sasindu Github Stats" src="https://github-readme-stats.vercel.app/api?username=sasindusachintha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&text_color=fff"/>
 
-<a href="https://github.com/sasindusachintha/github-readme-stats">
-<img alt="Top Languages" src="https://github-readme-stats-two-theta-36.vercel.app/api/top-langs/?username=sasindusachintha&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D111[...]
-</a>
+<img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasindusachintha&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117&text_color=fff"/>
 </p>
 
 ---
