@@ -83,13 +83,6 @@ I am currently studying a **Higher Diploma in Computing / Software Engineering**
 ✔ Sales & inventory tracking  
 📂 Tech: C++, File I/O, OOP Design Patterns
 
-### 🍰 **Java – Sweet Cupcake Shop GUI**
-✔ Full-featured Java Swing desktop application  
-✔ Customer & order management system  
-✔ Automatic bill calculation & receipt generation  
-✔ Event-driven UI with data persistence  
-📂 Tech: Java Swing, Event Handling, Data Management  
-
 ### 🌿 **GreenTrack – Environmental Database System**
 ✔ Fully normalized relational database design  
 ✔ Complex ERD with stored procedures & queries  
