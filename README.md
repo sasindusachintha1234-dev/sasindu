@@ -56,31 +56,45 @@ I am currently studying a **Higher Diploma in Computing / Software Engineering**
 
 ## 📌 Featured Projects
 
+### 🤖 **BizShield AI – AI Security Solution**  
+✔ AI-powered business security & threat detection  
+✔ Modern architecture with scalable design  
+✔ Advanced analytics & monitoring  
+📂 Tech: Python, Machine Learning, Security
 
-### 💬 **Java – JavaChatApp (Chat Application)**  
-✔ Java real-time chat app (Server + Client)  
-✔ Java Socket Programming  
-✔ Basic messaging + multi-client  
-✔ Server & Client included  
-✔ Tech: Java, Socket API, Networking
+### 💬 **Java – JavaChatApp (Real-Time Chat)**  
+✔ Fully functional Java Socket-based chat application  
+✔ Multi-client server architecture  
+✔ Real-time messaging with connection management  
+✔ Thread-based client handling  
+📂 Tech: Java, Socket Programming, Networking
+
+### 📱 **EduMind Web & Mobile – Learning Platform**  
+✔ Full-stack educational application  
+✔ Web and mobile responsive design  
+✔ User management & course delivery  
+✔ Interactive learning interface  
+📂 Tech: React/Web, React Native, Backend Integration
 
 ### 📘 **C++ – Bookshop Management System**
-✔ Menu-driven & OOP  
-✔ File Handling & CRUD Operations  
-✔ Login & User Management  
-✔ Sales Module  
-📂 Tech: C++, File I/O, OOP  
+✔ Menu-driven desktop application with OOP design  
+✔ File-based persistence & CRUD operations  
+✔ Login system & user management  
+✔ Sales & inventory tracking  
+📂 Tech: C++, File I/O, OOP Design Patterns
 
 ### 🍰 **Java – Sweet Cupcake Shop GUI**
-✔ Java Swing Interface  
-✔ Customer & Order Management  
-✔ Automatic Bill Calculation  
-📂 Tech: Java, Swing, Event Handling  
+✔ Full-featured Java Swing desktop application  
+✔ Customer & order management system  
+✔ Automatic bill calculation & receipt generation  
+✔ Event-driven UI with data persistence  
+📂 Tech: Java Swing, Event Handling, Data Management  
 
-### 🌿 **GreenTrack – Database System**
-✔ Fully Normalized Database  
-✔ Relational ERD & Stored Queries  
-📂 Tech: SQL, Relational DB Design  
+### 🌿 **GreenTrack – Environmental Database System**
+✔ Fully normalized relational database design  
+✔ Complex ERD with stored procedures & queries  
+✔ Environmental data tracking & analytics  
+📂 Tech: SQL, Relational Database Design, Optimization
 
 ---
 
@@ -96,11 +110,11 @@ I am currently studying a **Higher Diploma in Computing / Software Engineering**
 
 <p align="center">
 <a href="https://github.com/sasindusachintha/github-readme-stats">
-<img alt="Sasindu Github Stats" src="https://github-readme-stats-two-theta-36.vercel.app/api?username=sasindusachintha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" />
+<img alt="Sasindu Github Stats" src="https://github-readme-stats-two-theta-36.vercel.app/api?username=sasindusachintha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D11[...]
 </a>
 
 <a href="https://github.com/sasindusachintha/github-readme-stats">
-<img alt="Top Languages" src="https://github-readme-stats-two-theta-36.vercel.app/api/top-langs/?username=sasindusachintha&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D1117" />
+<img alt="Top Languages" src="https://github-readme-stats-two-theta-36.vercel.app/api/top-langs/?username=sasindusachintha&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=0D111[...]
 </a>
 </p>
 
